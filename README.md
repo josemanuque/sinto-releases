@@ -14,11 +14,12 @@ Sinto doesn't come with any channels: you need your own IPTV subscription.
 1. Install **Downloader** (by AFTVnews) from the Play Store.
 2. Allow it to install apps: **Settings › System › About**, click **Android TV OS build** 7 times,
    then in **Settings › Apps › Security & restrictions › Unknown sources** turn on Downloader.
-3. In Downloader, type:
+3. In Downloader, type the code **4965523** and press Go, then **Install**.
+
+   The code opens this link, which you can also type instead:
    ```
    github.com/josemanuque/sinto-releases/releases/latest/download/sinto-armeabi-v7a.apk
    ```
-   then **Install**.
 
 `armeabi-v7a` runs on nearly every Google TV box. `sinto-arm64-v8a.apk` is for 64-bit boxes.
 
